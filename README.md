@@ -119,17 +119,8 @@ Code privé
 
 </details>
 
-<details>
-<summary><b>Outillage</b></summary>
-<br>
+## 🧰 My toolbox
 
-| Panneau | Branché dessus |
-|:--|:--|
-| **Interface** | React, TypeScript, Inertia.js, Livewire, Alpine.js, Tailwind CSS |
-| **Logique** | PHP, Laravel, Filament, Node.js, Electron, MySQL, PostgreSQL |
-| **Terrain** | AWS (EC2, S3, RDS, Route 53), Windows Server, Active Directory |
-| **En cours de câblage** | NestJS, Next.js, architectures API + front-end séparés |
-
-</details>
+<img src="./baie/12-toolbox.svg" width="100%" alt="My toolbox. Interface : React, TypeScript, Inertia.js, Livewire, Alpine.js, Tailwind CSS, Vite. Logique : PHP, Laravel, Filament, Node.js, Electron, MySQL, PostgreSQL. Terrain : AWS, Windows Server, Active Directory, Git, GitHub Actions. À affûter : NestJS, Next.js.">
 
 <sub>🇬🇧 Full-stack developer (Laravel, React, TypeScript) and sysadmin, based in Casablanca. I build business apps, run my own SaaS for optical shops and maintain NovaTerm, an open-source SSH client. <a href="https://mouktadirservices.com">mouktadirservices.com</a></sub>
