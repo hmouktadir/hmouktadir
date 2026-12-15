@@ -127,7 +127,7 @@ Code privé
 |:--|:--|
 | **Interface** | React, TypeScript, Inertia.js, Livewire, Alpine.js, Tailwind CSS |
 | **Logique** | PHP, Laravel, Filament, Node.js, Electron, MySQL, PostgreSQL |
-| **Terrain** | AWS (EC2, S3, RDS, Route 53), Windows Server, Active Directory, VMware, pfSense, Wazuh |
+| **Terrain** | AWS (EC2, S3, RDS, Route 53), Windows Server, Active Directory |
 | **En cours de câblage** | NestJS, Next.js, architectures API + front-end séparés |
 
 </details>
