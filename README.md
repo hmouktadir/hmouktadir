@@ -1,6 +1,6 @@
 **Développeur full stack Laravel / React et administrateur système, à Casablanca.** Touchez une façade pour ouvrir le projet.
 
-<p><a href="https://mouktadirservices.com"><img src="./baie/00-toit.svg" width="100%" align="top" alt="Houssam Mouktadir, développeur full stack et administrateur système. Je range la foudre dans des armoires."></a><a href="https://github.com/hmouktadir/novaterm"><img src="./baie/01-novaterm.svg" width="100%" align="top" alt="NovaTerm : une serrure qui chuchote aux machines lointaines"></a><a href="https://optic-management.com"><img src="./baie/02-optic-management.svg" width="100%" align="top" alt="Optic Management : deux lunes de verre y apprennent à compter"></a><a href="https://socrateoptic.ma"><img src="./baie/03-socrate-optic.svg" width="100%" align="top" alt="Socrate Optic : un miroir qui livre à domicile"></a><a href="https://flana.ma"><img src="./baie/04-flana.svg" width="100%" align="top" alt="FLANA : l'hiver y négocie avec la laine"></a><a href="#notice-de-larmoire"><img src="./baie/05-e-tadakiry.svg" width="100%" align="top" alt="E-Tadakiry : mille mains, une seule dernière chaise"></a><a href="#notice-de-larmoire"><img src="./baie/06-intaj-connex.svg" width="100%" align="top" alt="Intaj-Connex : un troupeau d'acier dont chaque ombre a un nom"></a><a href="https://eursudlogistique.com"><img src="./baie/07-eursud.svg" width="100%" align="top" alt="EURSUD Logistique : le fil que la marchandise laisse derrière elle"></a><a href="#notice-de-larmoire"><img src="./baie/08-inventory-lmi.svg" width="100%" align="top" alt="InventoryLMI : l'état civil des machines qui dorment debout"></a><a href="#notice-de-larmoire"><img src="./baie/09-switch.svg" width="100%" align="top" alt="Switch : l'arbre généalogique des murs"></a><a href="#notice-de-larmoire"><img src="./baie/10-veeaclinic.svg" width="100%" align="top" alt="VeeaClinic Dental : apprendre à planter un arbre en tenant la pelle à deux"></a><a href="https://mouktadirservices.com"><img src="./baie/11-port-libre.svg" width="100%" align="top" alt="Port libre. Il attend votre orage."></a></p>
+<p><a href="https://mouktadirservices.vercel.app"><img src="./baie/00-toit.svg" width="100%" align="top" alt="Houssam Mouktadir, développeur full stack et administrateur système. Je range la foudre dans des armoires."></a><a href="https://github.com/hmouktadir/novaterm"><img src="./baie/01-novaterm.svg" width="100%" align="top" alt="NovaTerm : une serrure qui chuchote aux machines lointaines"></a><a href="https://optic-management.com"><img src="./baie/02-optic-management.svg" width="100%" align="top" alt="Optic Management : deux lunes de verre y apprennent à compter"></a><a href="https://socrateoptic.ma"><img src="./baie/03-socrate-optic.svg" width="100%" align="top" alt="Socrate Optic : un miroir qui livre à domicile"></a><a href="https://flana.ma"><img src="./baie/04-flana.svg" width="100%" align="top" alt="FLANA : l'hiver y négocie avec la laine"></a><a href="#notice-de-larmoire"><img src="./baie/05-e-tadakiry.svg" width="100%" align="top" alt="E-Tadakiry : mille mains, une seule dernière chaise"></a><a href="#notice-de-larmoire"><img src="./baie/06-intaj-connex.svg" width="100%" align="top" alt="Intaj-Connex : un troupeau d'acier dont chaque ombre a un nom"></a><a href="https://eursudlogistique.com"><img src="./baie/07-eursud.svg" width="100%" align="top" alt="EURSUD Logistique : le fil que la marchandise laisse derrière elle"></a><a href="#notice-de-larmoire"><img src="./baie/08-inventory-lmi.svg" width="100%" align="top" alt="InventoryLMI : l'état civil des machines qui dorment debout"></a><a href="#notice-de-larmoire"><img src="./baie/09-switch.svg" width="100%" align="top" alt="Switch : l'arbre généalogique des murs"></a><a href="#notice-de-larmoire"><img src="./baie/10-veeaclinic.svg" width="100%" align="top" alt="VeeaClinic Dental : apprendre à planter un arbre en tenant la pelle à deux"></a><a href="https://mouktadirservices.vercel.app"><img src="./baie/11-mouktadir-services.svg" width="100%" align="top" alt="Mouktadir Services : le crayon habite la maison qu'il dessine"></a><a href="https://mouktadirservices.vercel.app"><img src="./baie/12-port-libre.svg" width="100%" align="top" alt="Port libre. Il attend votre orage."></a></p>
 
 ## Notice de l'armoire
 
@@ -117,10 +117,21 @@ Encadrer un stage avec un vrai projet, documenté de bout en bout.
 
 Code privé
 
+#### Mouktadir Services
+
+Mon studio de design et de développement à Casablanca : l'identité et le code dans la même main, pour ne rien perdre entre les deux.
+
+- Site bilingue français et anglais, entièrement statique
+- Services, études de cas et formulaire de contact
+- Chaque projet est un simple fichier texte, facile à ajouter
+- Construit avec Astro 5, React 19, Tailwind 4
+
+Code privé · [mouktadirservices.vercel.app](https://mouktadirservices.vercel.app)
+
 </details>
 
 ## 🧰 My toolbox
 
-<img src="./baie/12-toolbox.svg" width="100%" alt="My toolbox. Interface : React, TypeScript, Inertia.js, Livewire, Alpine.js, Tailwind CSS, Vite. Logique : PHP, Laravel, Filament, Node.js, Electron, MySQL, PostgreSQL. Terrain : AWS, Windows Server, Active Directory, Git, GitHub Actions. À affûter : NestJS, Next.js.">
+<img src="./baie/13-toolbox.svg" width="100%" alt="My toolbox. Interface : React, TypeScript, Inertia.js, Livewire, Alpine.js, Tailwind CSS, Vite. Logique : PHP, Laravel, Filament, Node.js, Electron, MySQL, PostgreSQL. Terrain : AWS, Windows Server, Active Directory, Git, GitHub Actions. À affûter : NestJS, Next.js.">
 
-<sub>🇬🇧 Full-stack developer (Laravel, React, TypeScript) and sysadmin, based in Casablanca. I build business apps, run my own SaaS for optical shops and maintain NovaTerm, an open-source SSH client. <a href="https://mouktadirservices.com">mouktadirservices.com</a></sub>
+<sub>🇬🇧 Full-stack developer (Laravel, React, TypeScript) and sysadmin, based in Casablanca. I build business apps, run my own SaaS for optical shops and maintain NovaTerm, an open-source SSH client. <a href="https://mouktadirservices.vercel.app">Mouktadir Services</a></sub>
